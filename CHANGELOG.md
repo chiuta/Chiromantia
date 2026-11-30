@@ -1,4 +1,9 @@
 # CHIROMANTIA — changelog
+## 2.6.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” la începutul conținutului, în 8 limbi (text static ales prin `html[lang]`; fără logică JavaScript nouă). Nu schimbă nivelul de dovezi: reia, pe scurt, ce afirmă deja aplicația. Traducerile fr/it/es/pt/de/hu: traducere automată, nerevizuită de un vorbitor nativ.
+- Test static nou: `tests/antet.test.mjs`. Verificat: axe-core pe antet (ro/en/hu, 360 și 1366 px, temă luminoasă și întunecată): 0 violări; fără depășire orizontală la 390 px. Antetul apare pe fila „Ghid pentru începători” (marcaj static în `src/js/00_core.js` și `src/css/00_base.css`, apoi în `index.html`); `chiromantia.html` rămâne copie identică cu `index.html`. Conținutul atlasului și nivelurile de dovezi nu s-au modificat. Notă: `src/VERSION` (2.5.7) nu urmează versiunea din `app.json`; nu l-am schimbat.
+
 ## 2.6.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
