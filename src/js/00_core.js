@@ -89,7 +89,7 @@ function render(){
  h+='<nav id="nav" class="'+(NM?"open":"")+'" aria-label="'+t("tNav")+'">'+MODS.map(function(m){return '<button data-act="tab" data-v="'+m.id+'"'+(S.tab===m.id?' class="on" aria-current="page"':'')+'>'+t(m.tab)+'</button>';}).join("")+'</nav>';
  var due=dueCount();if(due)h+='<div class="due" role="status"><span>'+fill(t("pdDue"),{n:due})+'</span> <button class="btn" data-act="goto" data-v="pred" data-k="">'+t("tPred")+'</button></div>';
  h+='<main id="main" tabindex="-1"><h2 class="sr">'+t(mod.tab)+'</h2>'+mod.view()+'</main>';
- h+='<footer>MIT · © Alexandru-Ionuț Chiuță (Alexio) · <span id="app-version">'+t("ver")+': @@VERSION@@ · '+t("upd")+': @@DATE@@</span></footer>';
+ h+='<footer>Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · <span id="app-version">'+t("ver")+': @@VERSION@@ · '+t("upd")+': @@DATE@@</span></footer>';
  app.innerHTML=h;
  var sk=document.getElementById("skip");if(sk)sk.textContent=t("skip");
  if(mod.after)mod.after();

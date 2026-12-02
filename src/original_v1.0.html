@@ -518,7 +518,7 @@ function render(){
  var h='<header><div><h1>CHIROMANTIA</h1><p class="sub">'+t("sub")+'</p></div><div class="ctl"><select data-act="lang" aria-label="Language">'+LN.map(function(n,i){return '<option value="'+i+'"'+(i===S.li?" selected":"")+'>'+n+'</option>';}).join("")+'</select><button class="btn" data-act="theme" aria-label="Theme">◐</button></div></header>';
  h+='<nav>'+tabs.map(function(x){return '<button data-act="tab" data-v="'+x[0]+'" class="'+(S.tab===x[0]?"on":"")+'">'+t(x[1])+'</button>';}).join("")+'</nav>';
  h+=S.tab==="hand"?vHand():S.tab==="types"?vTypes():S.tab==="signs"?vSigns():S.tab==="reader"?vReader():vAbout();
- h+='<footer>MIT · © Alexandru-Ionuț Chiuță (Alexio) · '+t("ver")+': 1.0 · '+t("upd")+': 04.11.2026</footer>';
+ h+='<footer>Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · '+t("ver")+': 1.0 · '+t("upd")+': 04.11.2026</footer>';
  document.getElementById("app").innerHTML=h;
 }
 

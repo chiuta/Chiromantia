@@ -117,7 +117,7 @@ ACT.shimg=function(){
  var y=P+125;g.font="30px system-ui,sans-serif";
  blocks.forEach(function(bl){bl.forEach(function(ln){g.fillText(ln,P,y);y+=42;});y+=14;});
  g.fillStyle="#6b5f55";g.font="italic 24px system-ui,sans-serif";note.forEach(function(ln){g.fillText(ln,P,y);y+=34;});
- g.font="20px system-ui,sans-serif";g.fillText("MIT · © Alexandru-Ionuț Chiuță (Alexio)",P,c.height-P+10);
+ g.font="20px system-ui,sans-serif";g.fillText("Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio)",P,c.height-P+10);
  c.toBlob(function(b){if(!b)return;var u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download="chiromantia-reading.png";document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(u);},2000);},"image/png");
 };
 MODS.push({id:"reader",tab:"tReader",view:vReader,after:fillNames});
