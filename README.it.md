@@ -45,7 +45,7 @@ I sorgenti sono in src/ (dati in src/data/*.json). Esegui python3 build.py; il r
 
 ## Licenza
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Sostegno
 

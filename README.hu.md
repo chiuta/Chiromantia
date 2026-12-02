@@ -45,7 +45,7 @@ A forrás az src/ mappában van (adatok: src/data/*.json). Futtasd: python3 buil
 
 ## Licenc
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Támogatás
 

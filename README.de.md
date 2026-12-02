@@ -45,7 +45,7 @@ Der Quellcode liegt in src/ (Daten in src/data/*.json). python3 build.py ausfüh
 
 ## Lizenz
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Unterstützung
 

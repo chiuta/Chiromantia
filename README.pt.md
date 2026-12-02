@@ -45,7 +45,7 @@ O código-fonte está em src/ (dados em src/data/*.json). Execute python3 build.
 
 ## Licença
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Apoio
 

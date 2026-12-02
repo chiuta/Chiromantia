@@ -45,7 +45,7 @@ El código fuente está en src/ (datos en src/data/*.json). Ejecuta python3 buil
 
 ## Licencia
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Apoyo
 

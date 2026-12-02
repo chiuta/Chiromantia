@@ -45,7 +45,7 @@ Sursele sunt în src/ (date în src/data/*.json). Rulează python3 build.py; rez
 
 ## Licență
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Suport
 

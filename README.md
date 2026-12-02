@@ -45,7 +45,7 @@ Sources are in src/ (data in src/data/*.json). Run python3 build.py; the output 
 
 ## License
 
-MIT. © Alexandru-Ionuț Chiuță (Alexio).
+Apache-2.0. © Alexandru-Ionuț Chiuță (Alexio).
 
 ## Support
 
