@@ -6,7 +6,7 @@
 //
 // URL: http://www.d-project.com/
 //
-// Licensed under the Apache-2.0 license:
+// Licensed under the MIT license:
 //  http://www.opensource.org/licenses/mit-license.php
 //
 // The word 'QR Code' is registered trademark of
