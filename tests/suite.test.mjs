@@ -9,7 +9,7 @@ let r = spawnSync('python3', ['validate.py'], {cwd: dir, encoding: 'utf8'});
 console.log(`${r.status === 0 ? 'ok' : 'FAIL'} validate.py — ${(r.stdout || '').trim().split('\n').pop()}`);
 if (r.status !== 0) process.exit(1);
 let ok = 1;
-for (const t of ['smoke', 'tabs', 'features', 'hostile', 'monkey', 'reader', 'calc', 'hits']) {
+for (const t of ['smoke', 'tabs', 'features', 'hostile', 'monkey', 'reader', 'calc', 'hits', 'forced-colors']) {
   r = spawnSync('node', [`tests/${t}.js`, html], {cwd: dir, encoding: 'utf8', timeout: 580000});
   console.log(`${r.status === 0 ? 'ok' : 'FAIL'} ${t}.js — ${(r.stdout || '').trim().split('\n').pop()}`);
   if (r.status !== 0) { console.log((r.stderr || '').slice(-400)); process.exit(1); }

@@ -1,4 +1,9 @@
 # CHIROMANTIA — changelog
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: în modul cu culori forțate (Windows High Contrast) fila activă din navigare, butoanele segmentate/etichetele selectate și focalizarea folosesc `Highlight`; înainte starea selectată dispărea.
+- Teste: `tests/forced-colors.js` (inclus în `tests/suite.test.mjs`).
+
 ## 2.6.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.

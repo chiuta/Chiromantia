@@ -16,8 +16,8 @@
   "storageKeys": [
     "chiromantia.v1"
   ],
-  "sizeBytes": 1261453,
-  "sha256": "68041d650bd05c7ebe0abc2ccc16361e976a8c133212c2c0c5d4aee428f92a91",
+  "sizeBytes": 1261772,
+  "sha256": "b3efe0221902f5d66a4720bfd6799668d89fc9d2e1a61a57a302890b9c0d4677",
   "csp": {
     "present": true,
     "directives": {
@@ -65,7 +65,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

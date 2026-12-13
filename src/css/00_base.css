@@ -137,6 +137,7 @@ mark{background:rgba(255,200,0,.35);color:inherit;border-radius:3px}
 .qf,.qlg,.card,.opt,h4,p{overflow-wrap:anywhere}.qlg{font-weight:700;padding:4px 0}
 .btn.on,.chips button.on{outline:2px solid transparent}
 @media (forced-colors:active){.card,.opt,.btn,select,input{border:1px solid CanvasText}.opt.good{border-width:3px}.opt.bad{border-style:dashed;border-width:3px}}
+@media (forced-colors:active){nav button.on{border-bottom:3px solid Highlight;color:Highlight}.seg button.on,.seg .btn.on{forced-color-adjust:none;background:Highlight;color:HighlightText;border-color:Highlight}.chips button.on{border:2px solid Highlight}:focus-visible{outline:3px solid Highlight;outline-offset:2px}}
 
 header{position:sticky;top:0;z-index:20;background:var(--bg);padding-top:8px;padding-bottom:8px}
 .badges{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:6px 0 10px}
