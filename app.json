@@ -16,8 +16,8 @@
   "storageKeys": [
     "chiromantia.v1"
   ],
-  "sizeBytes": 1261453,
-  "sha256": "68041d650bd05c7ebe0abc2ccc16361e976a8c133212c2c0c5d4aee428f92a91",
+  "sizeBytes": 1291044,
+  "sha256": "affee76ce06ebd8f9cba35799ea6bc352504952cf78e0afdccedc795c1dfeca7",
   "csp": {
     "present": true,
     "directives": {
@@ -61,11 +61,12 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -76,8 +77,20 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 48,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
