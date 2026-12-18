@@ -16,8 +16,8 @@
   "storageKeys": [
     "chiromantia.v1"
   ],
-  "sizeBytes": 1292645,
-  "sha256": "6b7bed1507f013c4f11c11fb215804d3fdab2766abaefe24f4a85974bc470052",
+  "sizeBytes": 1293980,
+  "sha256": "cb3d8da37a03656fd64ea381ae7c6377e5a7cb093be9842b27c3f508bca85304",
   "csp": {
     "present": true,
     "directives": {
