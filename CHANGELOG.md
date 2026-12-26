@@ -1,6 +1,7 @@
 # CHIROMANTIA — changelog
 ## 2.7.0 — 2026-12-26
 
+- Data „actualizat” din subsol fusese înlocuită cu numărul de versiune la lansarea de azi: corectată la 26.12.2026.
 - Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
 - fff-kit 1.8.3 (sursa din hub, reinjectată): modulul bundle — copiile de siguranță salvate sub un slug cu majuscule (18–23 decembrie 2026) sunt recunoscute și aduse la slugul curent, fără suprascriere.
 
