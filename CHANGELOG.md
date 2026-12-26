@@ -1,4 +1,9 @@
 # CHIROMANTIA — changelog
+## 2.7.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+- fff-kit 1.8.3 (sursa din hub, reinjectată): modulul bundle — copiile de siguranță salvate sub un slug cu majuscule (18–23 decembrie 2026) sunt recunoscute și aduse la slugul curent, fără suprascriere.
+
 ## 2.6.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.

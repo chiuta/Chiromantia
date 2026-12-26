@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "chiromantia",
   "name": "CHIROMANTIA",
-  "version": "2.6.5",
-  "updated": "2026-12-13",
+  "version": "2.7.0",
+  "updated": "2026-12-26",
   "description": "CHIROMANTIA — atlas interactiv de chiromanție: harta palmei cu linii, coline, degete, tipuri de mână și gândire critică. Un singur fișier, offline, 8 limbi.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
   "storageKeys": [
     "chiromantia.v1"
   ],
-  "sizeBytes": 1296418,
-  "sha256": "15581ad0f282fe507368cae33a882fc537faf96cf67b0cc0775fb9095b33c7f9",
+  "sizeBytes": 1298979,
+  "sha256": "69ec3132d1803b1194d5c33af300e835c2c77b90624d07c6b27448459d298619",
   "csp": {
     "present": true,
     "directives": {
