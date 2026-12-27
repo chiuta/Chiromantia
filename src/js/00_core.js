@@ -50,6 +50,13 @@ function loadState(){
 }
 function cleanProf(q){return {n:String(q.n||"").replace(/[\u0000-\u001f<>]/g,"").slice(0,40),note:typeof q.note==="string"?q.note.replace(/[\u0000-\u001f<>]/g," ").slice(0,300):"",RH:{l:cleanR(q.RH&&q.RH.l),r:cleanR(q.RH&&q.RH.r)}};}
 function setRH(){S.R=S.RH[S.rh];}
+/* Altă filă a salvat: preia starea ei, ca această filă să nu o suprascrie la următorul save(). Limba, tema și secțiunea curente rămân. */
+window.addEventListener("storage",function(e){
+ if(e.key!==KEY&&e.key!==null)return;
+ var li=S.li,th=S.theme,tab=S.tab;
+ S.prof=[];S.pr=[];S.ml=[];S.st={};S.lt={};
+ loadState();S.li=li;S.theme=th;S.tab=tab;setRH();render();
+});
 function save(){try{localStorage.setItem(KEY,JSON.stringify({li:S.li,theme:S.theme,tab:S.tab,hand:S.hand,lay:S.lay,sel:S.sel,RH:S.RH,rh:S.rh,prof:S.prof,fs:S.fs,hc:S.hc,st:S.st,lt:S.lt,ml:S.ml,pr:S.pr,unc:S.unc,calc:S.calc,meas:S.meas,dc:S.dc}));}catch(e){}}
 function t(k){var r=U[k];return r?(r[S.li]||r[1]||k):k;}
 function L(a){return a?(a[S.li]||a[1]||""):"";}

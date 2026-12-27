@@ -5391,7 +5391,7 @@ html.fff-oldsel:not([data-fff-ux="off"]){-webkit-text-size-adjust:100%;text-size
 <meta name="application-version" content="2.7.0">
 <meta name="last-updated" content="2026-12-26">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RB0/yUMidIgW8D0CgMVzwQ9hppG/jN+UN/9BaLGlHIY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-Lh0l8U+B70OVsDGRPLpXqgo077lktm3ka4xJGKdiJNg=' 'sha256-Cwg2v6Ayzar1npjOlxIL84XuW0w42znad4WDTKDMoQo=' 'sha256-9wjDLdnOrNt0B7TUk6P4yuW7XnwbJG5/SjIF5am8Hzw=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RB0/yUMidIgW8D0CgMVzwQ9hppG/jN+UN/9BaLGlHIY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-Lh0l8U+B70OVsDGRPLpXqgo077lktm3ka4xJGKdiJNg=' 'sha256-Cwg2v6Ayzar1npjOlxIL84XuW0w42znad4WDTKDMoQo=' 'sha256-b68RdnlQhVnCkmp8xcEZ+3aYM/t1mWTqaCVwqhY2A9Q=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <title>CHIROMANTIA</title>
 <meta name="theme-color" content="#8b4a2b">
 <meta name="description" content="CHIROMANTIA — atlas interactiv de chiromanție: harta palmei cu linii, coline, degete, tipuri de mână și gândire critică. Un singur fișier, offline, 8 limbi.">
@@ -5649,6 +5649,13 @@ function loadState(){
 }
 function cleanProf(q){return {n:String(q.n||"").replace(/[\u0000-\u001f<>]/g,"").slice(0,40),note:typeof q.note==="string"?q.note.replace(/[\u0000-\u001f<>]/g," ").slice(0,300):"",RH:{l:cleanR(q.RH&&q.RH.l),r:cleanR(q.RH&&q.RH.r)}};}
 function setRH(){S.R=S.RH[S.rh];}
+/* Altă filă a salvat: preia starea ei, ca această filă să nu o suprascrie la următorul save(). Limba, tema și secțiunea curente rămân. */
+window.addEventListener("storage",function(e){
+ if(e.key!==KEY&&e.key!==null)return;
+ var li=S.li,th=S.theme,tab=S.tab;
+ S.prof=[];S.pr=[];S.ml=[];S.st={};S.lt={};
+ loadState();S.li=li;S.theme=th;S.tab=tab;setRH();render();
+});
 function save(){try{localStorage.setItem(KEY,JSON.stringify({li:S.li,theme:S.theme,tab:S.tab,hand:S.hand,lay:S.lay,sel:S.sel,RH:S.RH,rh:S.rh,prof:S.prof,fs:S.fs,hc:S.hc,st:S.st,lt:S.lt,ml:S.ml,pr:S.pr,unc:S.unc,calc:S.calc,meas:S.meas,dc:S.dc}));}catch(e){}}
 function t(k){var r=U[k];return r?(r[S.li]||r[1]||k):k;}
 function L(a){return a?(a[S.li]||a[1]||""):"";}
