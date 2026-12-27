@@ -1,4 +1,9 @@
 # CHIROMANTIA — changelog
+## 2.7.1 — 2026-12-27
+
+- Două file deschise: fila veche preia starea salvată în cealaltă și nu mai șterge profilurile
+- fff-kit 1.8.5: bara de zoom nu mai acoperă controale; anularea importului și sincronizarea nu mai pierd date.
+
 ## 2.7.0 — 2026-12-26
 
 - Data „actualizat” din subsol fusese înlocuită cu numărul de versiune la lansarea de azi: corectată la 26.12.2026.
