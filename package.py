@@ -18,6 +18,8 @@ self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('chiromantia-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(caches.match(e.request,{ignoreSearch:e.request.mode==="navigate"}).then(r=>r||fetch(e.request)));});
 '''%ver)
+# chiromantia.html = index.html; cheia de cache (sufixul .u) acoperă ambele pagini
+subprocess.check_call([sys.executable,'tools/sync-copie.py',P])
 for f in sorted(os.listdir('patches/readme')) if os.path.isdir('patches/readme') else []:
     s=open('patches/readme/'+f,encoding='utf-8').read().replace('@@VERSION@@',ver).replace('@@DATE@@',date)
     code=f.split('.')[1]
@@ -32,7 +34,7 @@ for f in sorted(os.listdir('patches/readme')) if os.path.isdir('patches/readme')
         else:s+=sec
     open(P+'/'+f,'w',encoding='utf-8').write(s)
 shutil.copy('CHANGELOG.md',P+'/CHANGELOG.md')
-shutil.copytree('src',P+'/src');[shutil.copy(f,P+'/'+f) for f in ('build.py','validate.py')]
+shutil.copytree('src',P+'/src');os.makedirs(P+'/tools');[shutil.copy(f,P+'/'+f) for f in ('build.py','validate.py','tools/sync-copie.py')]
 y=datetime.date.today().year
 shutil.copy('LICENSE',P+'/LICENSE')
 shutil.copy('NOTICE',P+'/NOTICE')
