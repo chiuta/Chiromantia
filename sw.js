@@ -1,4 +1,4 @@
-const C="chiromantia-2.7.1.u2538400a";const A=["./","./index.html","./chiromantia.html","./manifest.webmanifest","./icon.svg"];
+const C="chiromantia-2.7.1.u7641583a";const A=["./","./index.html","./chiromantia.html","./manifest.webmanifest","./icon.svg"];
 /*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(A.map(function(u){return new Request(u,{cache:'reload'})}))));});
